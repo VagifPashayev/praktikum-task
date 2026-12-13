@@ -34,3 +34,20 @@ CREATE TABLE student_phones (
     phone_number VARCHAR(20) NOT NULL,
     PRIMARY KEY (student_id, phone_number)
 );
+
+CREATE TABLE courses (
+    course_code VARCHAR(15) PRIMARY KEY,
+    title VARCHAR(150) NOT NULL,
+    credits INT NOT NULL CHECK (credits BETWEEN 1 AND 6),
+    dept_id INT NOT NULL REFERENCES departments(dept_id),
+    instructor_id INT NOT NULL REFERENCES instructors(instructor_id)
+);
+
+CREATE TABLE enrollments (
+    enrollment_id SERIAL PRIMARY KEY,
+    student_id VARCHAR(10) NOT NULL REFERENCES students(student_id) ON DELETE CASCADE,
+    course_code VARCHAR(15) NOT NULL REFERENCES courses(course_code),
+    semester VARCHAR(20) NOT NULL,
+    grade INT CHECK (grade BETWEEN 0 AND 100),
+    UNIQUE (student_id, course_code, semester)
+);
