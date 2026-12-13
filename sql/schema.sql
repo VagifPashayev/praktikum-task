@@ -21,3 +21,16 @@ CREATE TABLE instructors (
     email VARCHAR(120) NOT NULL UNIQUE,
     dept_id INT NOT NULL REFERENCES departments(dept_id)
 );
+
+CREATE TABLE students (
+    student_id VARCHAR(10) PRIMARY KEY,
+    full_name VARCHAR(100) NOT NULL,
+    email VARCHAR(120) NOT NULL UNIQUE,
+    enrollment_date DATE NOT NULL DEFAULT CURRENT_DATE
+);
+
+CREATE TABLE student_phones (
+    student_id VARCHAR(10) NOT NULL REFERENCES students(student_id) ON DELETE CASCADE,
+    phone_number VARCHAR(20) NOT NULL,
+    PRIMARY KEY (student_id, phone_number)
+);
