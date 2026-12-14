@@ -62,3 +62,18 @@ INSERT INTO student_phones (student_id, phone_number) VALUES
     ('S114', '070-543-8769'),
     ('S115', '051-654-9870'),
     ('S116', '077-765-0981');
+
+-- Kurslar. PHYS305 üçün qeydiyyat yoxdur.
+INSERT INTO courses (course_code, title, credits, dept_id, instructor_id) VALUES
+    ('CS101', 'Proqramlaşdırmaya giriş', 4, 1, 1),
+    ('CS205', 'Verilənlər bazası', 3, 1, 3),
+    ('CS301', 'Alqoritmlər və məlumat strukturları', 5, 1, 1),
+    ('CS310', 'Əməliyyat sistemləri', 4, 1, 3),
+    ('MATH201', 'Xətti cəbr', 3, 2, 2),
+    ('MATH204', 'Ehtimal nəzəriyyəsi', 4, 2, 5),
+    ('MATH102', 'Riyazi analiz', 5, 2, 2),
+    ('ECON110', 'Mikroiqtisadiyyat', 3, 3, 4),
+    ('ECON210', 'Makroiqtisadiyyat', 3, 3, 8),
+    ('PHYS101', 'Ümumi fizika', 4, 4, 6),
+    ('PHYS305', 'Kvant mexanikası', 4, 4, 6),
+    ('ENG201', 'Mühəndislik mexanikası', 3, 5, 7);
