@@ -20,3 +20,45 @@ INSERT INTO instructors (full_name, email, dept_id) VALUES
     ('S. Rəhimova', 's.rahimova@uni.edu', 4),
     ('T. Nəsirov', 't.nasirov@uni.edu', 5),
     ('G. Bağırova', 'g.bagirova@uni.edu', 3);
+
+-- Tələbələr. S116 heç bir kursa yazılmayıb.
+INSERT INTO students (student_id, full_name, email, enrollment_date) VALUES
+    ('S101', 'Aysel Məmmədova', 'aysel@uni.edu', '2024-09-15'),
+    ('S102', 'Tural Kərimov', 'tural@uni.edu', '2024-09-15'),
+    ('S103', 'Leyla Hüseynova', 'leyla@uni.edu', '2024-09-15'),
+    ('S104', 'Anar Qasımov', 'anar@uni.edu', '2024-09-15'),
+    ('S105', 'Nigar Əlizadə', 'nigar@uni.edu', '2024-09-16'),
+    ('S106', 'Elvin Rzayev', 'elvin@uni.edu', '2024-09-16'),
+    ('S107', 'Aydan Səfərova', 'aydan@uni.edu', '2025-09-15'),
+    ('S108', 'Kamran Babayev', 'kamran@uni.edu', '2025-09-15'),
+    ('S109', 'Günel Cəfərova', 'gunel@uni.edu', '2025-09-15'),
+    ('S110', 'Rəşad Mustafayev', 'rashad@uni.edu', '2025-09-15'),
+    ('S111', 'Səbinə Orucova', 'sabina@uni.edu', '2025-09-16'),
+    ('S112', 'Fərid Əhmədov', 'farid@uni.edu', '2025-09-16'),
+    ('S113', 'Arzu Nəbiyeva', 'arzu@uni.edu', '2026-09-15'),
+    ('S114', 'Orxan Şükürov', 'orxan@uni.edu', '2026-09-15'),
+    ('S115', 'Zəhra Məlikova', 'zahra@uni.edu', '2026-09-15'),
+    ('S116', 'Murad Ələkbərov', 'murad@uni.edu', '2026-09-15');
+
+-- Telefon nömrələri
+INSERT INTO student_phones (student_id, phone_number) VALUES
+    ('S101', '050-111-2233'),
+    ('S101', '055-444-5566'),
+    ('S102', '070-222-3344'),
+    ('S103', '051-333-4455'),
+    ('S103', '077-666-7788'),
+    ('S104', '050-234-5678'),
+    ('S104', '055-234-5678'),
+    ('S105', '051-345-6789'),
+    ('S106', '070-456-7890'),
+    ('S107', '077-567-8901'),
+    ('S108', '050-678-9012'),
+    ('S109', '055-789-0123'),
+    ('S109', '070-789-0123'),
+    ('S110', '051-890-1234'),
+    ('S111', '077-901-2345'),
+    ('S112', '050-321-6547'),
+    ('S113', '055-432-7658'),
+    ('S114', '070-543-8769'),
+    ('S115', '051-654-9870'),
+    ('S116', '077-765-0981');
