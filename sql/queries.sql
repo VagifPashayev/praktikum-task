@@ -92,3 +92,18 @@ JOIN courses c ON e.course_code = c.course_code
 WHERE e.semester = 'Payız 2026'
 GROUP BY s.student_id, s.full_name
 ORDER BY total_credits DESC, s.full_name ASC;
+
+-- Məlumatı dəyişən sorğular
+
+-- Q11. S102-nin Payız 2026-da CS101 üzrə qiymətini 72-yə düzəldirəm.
+UPDATE enrollments
+SET grade = 72
+WHERE student_id = 'S102'
+  AND course_code = 'CS101'
+  AND semester = 'Payız 2026';
+
+-- Q12. S103-ün Yaz 2026-da ECON110 üzrə qeydiyyatını silirəm.
+DELETE FROM enrollments
+WHERE student_id = 'S103'
+  AND course_code = 'ECON110'
+  AND semester = 'Yaz 2026';
